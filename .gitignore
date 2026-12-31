@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+# client material and results never go in here
+results/
+output/
+reports/
+program/
+*.omf
+*.aaf
+*.wav
+*.aif
+*.ptx
+*.ptxt
+*.csv
+*.mov
+*.mp4
