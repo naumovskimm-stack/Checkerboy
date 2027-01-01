@@ -1,6 +1,6 @@
 ; The installer (Inno Setup 6.6 or newer). Made by: python app\build.py "<new folder>" setup
 ; It puts Checkerboy into C:\Program Files\Checkerboy, with an icon in the Start menu and, if wanted, on the Desktop.
-; Checkerboy-Setup-5.1.exe /CURRENTUSER installs it for one user only, without administrator rights.
+; Checkerboy-Setup-5.2.exe /CURRENTUSER installs it for one user only, without administrator rights.
 
 [Setup]
 AppId={{5D1C7C0A-3B0E-4C57-9E3B-6A1F0C2D8B51}

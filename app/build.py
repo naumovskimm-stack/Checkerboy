@@ -4,7 +4,7 @@ Pillow (drawing), pyaaf2 (AAF), PyAV with FFmpeg (video) and the letter Inter go
 The exe is made with the C# compiler that is part of Windows. Tests, results and client files are not copied."""
 import compileall, glob, os, py_compile, shutil, subprocess, sys, tempfile
 import PIL, pictures
-VERSION = '5.1'          # of the program and of the installer
+VERSION = '5.2'          # of the program and of the installer
 HERE = os.path.dirname(os.path.abspath(__file__)); PY = sys.base_prefix
 CSC = os.path.join(os.environ['WINDIR'], r'Microsoft.NET\Framework64\v4.0.30319\csc.exe')
 NOT_LIB = {'test', 'idlelib', 'ensurepip', 'site-packages', 'turtledemo', '__pycache__', 'venv', 'lib2to3', 'pydoc_data'}

@@ -1,6 +1,7 @@
 """python -m unittest -v test_flat_list   uses small made-up WAVs in a temporary folder"""
 import os, random, tempfile, unittest
 from collections import namedtuple
+import flat_list, speech
 from flat_list import BARELY, SILENT, flat_places, save, flat_clips
 from remove_list import Audio
 from test_listening import s24, wav
@@ -20,6 +21,8 @@ class Flat(unittest.TestCase):
     def test_no_signal(self): self.assertEqual(self.run_([0] * N), [SILENT])
     def test_last_bit_flickers(self): r = random.Random(2); self.assertEqual(self.run_([r.randint(-1, 1) for _ in range(N)]), [BARELY])
     def test_barely_any(self): self.assertEqual(self.run_(self.hiss(-80)), [BARELY])
+    def test_just_under_and_just_over_the_limit(self): self.assertEqual(self.run_(self.hiss(-65.5)), [BARELY]); self.assertEqual(self.run_(self.hiss(-64.5)), [])
+    def test_body_cam_check_has_the_same_limit(self): self.assertAlmostEqual(speech.SILENT, 10 ** (flat_list.LIMIT / 20))
     def test_quiet_room_stays(self): self.assertEqual(self.run_(self.hiss(-60)), [])
     def test_one_tiny_sound_in_silence_stays(self):
         for at in (20000, 24799, 24800, 119999): a = [0] * N; a[at] = int(FULL * .002); self.assertEqual(self.run_(a), [], at)      # -54 dB, half swing -60

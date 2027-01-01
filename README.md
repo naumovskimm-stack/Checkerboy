@@ -12,14 +12,14 @@ The original files are never changed, and no clip is cut or moved in time.
 - Finds the scenes from the recording names and lets them take turns on the DX and DX B tracks.
 - Keeps each mic on the same track number in the whole file, with the boom on top.
 - Finds dialogue, effects, foley, music, body cam and interviews. You can change any of them with "This is".
-- Leaves out flat clips and exact copies.
+- Leaves out flat clips (nothing in the whole clip reaches -65 dB) and exact copies.
 - Shows the waveform of every mic, with the video in sync beside it.
 - Puts mics that don't fit in your template into a second file.
 - Works at 23.976, 24, 25, 29.97 (drop and non-drop) and 30 fps.
 
 ## Install it
 
-1. Download **Checkerboy-Setup-5.1.exe** from the [latest release](../../releases/latest) and open it.
+1. Download **Checkerboy-Setup-5.2.exe** from the [latest release](../../releases/latest) and open it.
 2. Click through the setup. It installs into `C:\Program Files\Checkerboy`.
 3. Open **Checkerboy** from the Start menu or the Desktop.
 

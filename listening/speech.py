@@ -17,7 +17,7 @@ The limits below were measured on Documentary and on named effects, music and mi
 import cmath, math, re, statistics
 YES, MAYBE = 4.0, 0.7         # score in 6 seconds
 SHORT, WORD = 0.15, 0.5       # seconds; under SHORT nothing can be told, under WORD never a 'no': one short word is easily missed
-SILENT = 10 ** (-70 / 20)     # the same limit as for flat clips
+SILENT = 10 ** (-65 / 20)     # the same limit as for flat clips
 IN, RATE = 48000, 8000
 N, HOP = 512, 128             # 0.064 s, 0.016 s
 BLOCK, OVER, AROUND = 6 * IN, IN // 4, 8 * IN

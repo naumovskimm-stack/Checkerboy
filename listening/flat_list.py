@@ -1,8 +1,9 @@
 """python flat_list.py <file.omf> <folder with WAVs or AIFFs> <new file.csv>   only reads; it removes nothing itself
 
 The user's rule of 27 Dec 2026: always leave out flat clips, with no signal or barely any, and do not change the order of the other tracks.
+The limit was -70 dB until 1 Jan 2027; the user wanted clips that are 5 dB louder to go too.
 Flat = in the part that plays, the loudest swing never reaches LIMIT. Every sample is looked at, so one short uhm keeps the clip.
-A constant offset does not count as sound. The limit is far below a quiet microphone: Episode has 85 clips under -80 dB, the next one is at -58 dB.
+A constant offset does not count as sound. The limit is below a quiet microphone: Episode has 85 clips under -80 dB, the next one is at -58 dB.
 Not looked at: clip gain, and the extra audio before and after the clip.
 A clip whose audio is damaged, missing or too short is never called flat.
 
@@ -16,7 +17,7 @@ sys.path.append(os.path.join(HERE, '..', 'formats'))
 from mix_pairs import _order, clips_with_wavs, timecode
 from remove_list import Audio
 
-LIMIT = -70.0         # dB below the loudest possible sample
+LIMIT = -65.0         # dB below the loudest possible sample
 STEP = 4800           # small, so that a normal clip is done after the first look
 HEAD = ['Suggestion', 'Track', 'Start', 'End', 'Clip', 'Level in dB', 'Reason', 'Start sample', 'End sample']
 SILENT, BARELY = 'flat: no signal at all', 'flat: barely any signal'
